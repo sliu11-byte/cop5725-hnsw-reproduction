@@ -43,13 +43,3 @@ For the optional [hnswlib reference](https://github.com/nmslib/hnswlib/tree/v0.8
 ./scripts/setup.sh --reference
 ./scripts/run_hnswlib_reference.sh
 ```
-
-## Regenerate the figures
-
-The [reference results](reference_results) contain the recorded main runs, the ablations, and the hnswlib reference. Run the figure script to write the aggregate CSV and the main, build-cost, and ablation figures in PNG and SVG formats to `reproduction_figures/`.
-
-```bash
-./scripts/plot_results.sh
-```
-
-To plot a fresh run, use `./scripts/plot_results.sh --input-dir results`.
