@@ -37,7 +37,7 @@ The main experiment uses the first 50,000 database vectors and the first 200 que
 
 Each ablation uses full HNSW with seed 43 and varies one setting while sweeping the five `efSearch` values. The size ablation uses nested prefixes of the 50k database and the same queries, with exact ground truth computed for each size. If the shared 50k baseline is missing, the ablation script runs it first. Each script reuses complete output CSVs on restart. The main seed 42 CSV is written to `results/sift_50k.csv`; the other CSVs, logs, and progress files are in `results/formal_50k/`.
 
-For the optional [hnswlib reference](https://github.com/nmslib/hnswlib/tree/v0.8.0), set up the separate Python 3.12 environment once. Building hnswlib from source requires a C++ compiler and Python development headers.
+For the optional [hnswlib reference](https://github.com/nmslib/hnswlib/tree/v0.8.0), set up the separate Python 3.12 environment once. The setup script uses conda-forge if `micromamba` is available. The pip installation route requires Python 3.12 with venv support, a C++ compiler, and Python development headers.
 
 ```bash
 ./scripts/setup.sh --reference

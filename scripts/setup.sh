@@ -14,6 +14,10 @@ case "${1:-}" in
             printf '%s\n' 'The hnswlib environment is ready.'
             exit 0
         fi
+        if [[ ! -e .reference_env ]] && command -v micromamba >/dev/null; then
+            exec micromamba create --yes --prefix "$PWD/.reference_env" \
+                --channel conda-forge python=3.12 numpy hnswlib=0.8.0
+        fi
         if ! .reference_env/bin/python -m pip --version >/dev/null 2>&1; then
             python3.12 -m venv .reference_env
         fi
