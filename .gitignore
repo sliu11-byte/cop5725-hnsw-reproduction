@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+results/
+data/
+.tools/
+.reference_env/
+/reports/
+/PROJECT_PLAN.md
+/reproduction_figures/
